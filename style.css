@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-image:url("background.jpg");
+    background-color:rgb(216, 112, 216);
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    height:100vh;
+}
+
+.container .img1{
+    width:160px;
+    height:160px;
+    border:4px solid hotpink;
+    border-radius:10px;
+    box-shadow:8px 8px 10px black;
+    position:absolute;
+    transform: rotate(45deg);
+    transition: 0.5em;
+}
+.container .img2{
+    width:160px;
+    height:160px;
+    border:4px solid hotpink;
+    border-radius:10px;
+    box-shadow:8px 8px 10px black;
+    position:absolute;
+    transform: rotate(45deg);
+    transition: 0.5em;
+}
+.container .img3{
+    width:190px;
+    height:190px;
+    border:4px solid hotpink;
+    border-radius:10px;
+    box-shadow:8px 8px 10px black;
+    position:absolute;
+    transform: rotate(45deg);
+    transition: 0.5em;;
+}
+.container .img4{
+    width:160px;
+    height:160px;
+    border:4px solid hotpink;
+    border-radius:10px;
+    box-shadow:8px 8px 10px black;
+    position:absolute;
+    transform: rotate(45deg);
+    transition: 0.5em;
+}
+.container .img5{
+    width:160px;
+    height:160px;
+    border:4px solid hotpink;
+    border-radius:10px;
+    box-shadow:8px 8px 10px black;
+    position:absolute;
+    transform: rotate(45deg);
+    transition: 0.5em;;
+}
+
+/* Top Left */
+.img1{
+    width:50%;
+    height:100vh;
+    position:relative;
+    top:75px;
+    left:400px;
+    transform: rotate(45deg);
+    
+}
+
+/* Top Right */
+.img2{
+    width:50%;
+    height:100vh;
+    position:relative;
+    top:65px;
+    right:350px;
+    transform: rotate(45deg);
+    
+}
+
+/* Center */
+.img3{
+    height: 70px;
+    width: 70px;
+    top:35%;
+    left:45%;
+    transform:translate(-50%,-50%);
+    transform: rotate(45deg);
+    
+}
+
+/* Bottom Left */
+.img4{
+    width:50%;
+    height:100vh;
+    position:relative;
+    bottom: 55px;
+    left:400px;
+    transform: rotate(45deg);
+    
+}
+
+/* Bottom Right */
+.img5{
+    width:50%;
+    height:100vh;
+    position:relative;
+    bottom:45px;
+    right:350px;
+    transform: rotate(45deg);
+    
+}
+
+
+
+
+
+
+
+
+
